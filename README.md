@@ -1,5 +1,7 @@
 # TitipO Backend Service — Divisi TitipO (Community Commerce)
 
+> **Core bisnis TitipO:** TitipO menghubungkan ibu rumah tangga dan siapa pun yang memasak di rumah dengan pedagang keliling yang mereka sukai dan percaya, untuk menitipkan belanjaan. [Selengkapnya](https://github.com/Coding-Skuy/TitipO-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 > **STATUS: stub — facade ke Lumbung.** Template awal Opsi A, belum logika produksi.
 > TownHall: [TitipO-TownHall](https://github.com/Coding-Skuy/TitipO-TownHall).
 > Auth ikut pola Lumbung — detail: `docs/auth.md`, TownHall Lumbung: [Lumbung-TownHall](https://github.com/Coding-Skuy/Lumbung-TownHall).
